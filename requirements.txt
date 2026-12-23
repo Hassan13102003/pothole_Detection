@@ -1,0 +1,9 @@
+# Starting point; use versions from the original working notebooks for reproducibility.
+torch
+torchvision
+ultralytics
+gradio
+numpy
+Pillow
+scipy
+pycocotools
